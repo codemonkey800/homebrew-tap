@@ -1,25 +1,25 @@
 class ServCli < Formula
   desc "A fast, single-binary static file server with a built-in file browser and viewers"
   homepage "https://github.com/codemonkey800/serv"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.1.0/serv-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "be6c56cf6d0b85f0f85b506fb969bc0db6f9dc7bd5666f4121fbf6bdf1df5f9f"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.2.0/serv-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "a12b7ae1a86b4f953fd4d82c9938ee8604ec451907e5aadcb2aba0e3fa42c004"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.1.0/serv-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "54fd7246e32cb899015ad3c56beb1e6dd8d08de9b822dd8e92b90f552c961ef9"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.2.0/serv-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a8299a05e6cdc5719d2222ab9a7222ef11a4e79f2f6153badd7397bcdb8447ea"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.1.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "045f365fee6b7054c96fa3b1983f8daca0eacc61ace7d3e9032939b771d89afa"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.2.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "5d3bf6beb6eaed4b14d63f3a3579cac20cab78c0c9f672e17002adc7826868eb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.1.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "1d3a402afdd25f13ff9e01fffa502dccec4fc58edcafa0b36392f8bc47b8048e"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.2.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "bfcb24fbe0efdb292879c3d0aae20bfd642fdd69235ed26d6b1a3a8d3cf9b6db"
     end
   end
   license "MIT"
@@ -67,6 +67,8 @@ class ServCli < Formula
     end
 
     install_binary_aliases!
+    generate_completions_from_executable(bin/"serv", "--completions")
+    (man1/"serv.1").write Utils.safe_popen_read(bin/"serv", "--manpage")
 
     # Homebrew will automatically install these, so we don't need to do that
     doc_files = Dir["README.*", "readme.*", "LICENSE", "LICENSE.*", "CHANGELOG.*"]
