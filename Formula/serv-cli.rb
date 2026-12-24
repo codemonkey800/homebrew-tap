@@ -1,25 +1,25 @@
 class ServCli < Formula
   desc "A fast, single-binary static file server with a built-in file browser and viewers"
   homepage "https://github.com/codemonkey800/serv"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "a371e3464eb3aeb4673159106e782d8dc36086fedbe8b5a2a396686591e816f6"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.6.0/serv-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "0befff907e56eb7ee3fed84e9eccbd6fb7fa04160905b2bc8891dfde356466b2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "4ee32208a022aafd9e948d508e641da27f58c6c6e4fc106e40bfac9588d74cad"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.6.0/serv-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "c18896f7398258ba05c47108afb5851c5b470d74f97384771ed66946c77e36e5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "f994c525fabb20e5aa436353e9a336b6ff1038d0aabe4d6b76469754ebd2f454"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.6.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "c0417c39a2a951d21a3590735aa55c0896c45e14cbdf57207a1690bb6a7ab0e5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "bba28aa69506f52e5ce676dce8d85407691a092d26b9aa0b39325ac464005291"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.6.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "e8fb46f14f919614aca29cf94315fa900f9a7d96642a5d4e9d526367d6609cd6"
     end
   end
   license "MIT"
