@@ -1,25 +1,25 @@
 class ServCli < Formula
-  desc "A fast, single-binary static file server with a built-in file browser and viewers"
-  homepage "https://github.com/codemonkey800/serv"
-  version "0.7.0"
+  desc "Self-hosted file server with a web file browser, uploads and WebDAV"
+  homepage "https://codemonkey800.github.io/serv/"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.7.0/serv-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "b5e93576c3a64faa8e3797a8506c27759a13639d0838ac6acacc86cb708438e1"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.8.0/serv-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "2dab2ef37ad948f51e14f409345f7e2b3862e27a523169d9d9266df03d3cb842"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.7.0/serv-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6a4fd1f65e78e082dfa40789ad64bea2f5f88957f595aebd91193063da571677"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.8.0/serv-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "38bbea9966d87f527f948ca44b79ee582e69ed60cefeb1cfd6e3d6ac4de8959b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.7.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "395bb03a90cb574555359dc9d1ce27355524e1986e08a4d01647e4e06043cafa"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.8.0/serv-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "e65759a96645eb94a3c0d9cd31082e1c6a51f6b2671e7b84a2714320b614b955"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codemonkey800/serv/releases/download/v0.7.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2df456d3ce1d31dd7370b136cdb91ffaf83b82d6fbdf6f8118d3d70c251863c5"
+      url "https://github.com/codemonkey800/serv/releases/download/v0.8.0/serv-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "23b3b7a7e7b54c21ae98dd9b5b995d1655f824aa56b0db5fd518ce9a38a57144"
     end
   end
   license "MIT"
